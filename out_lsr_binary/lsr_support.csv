@@ -1,0 +1,10 @@
+rule,n_lfs,n_pos_lfs,method,coverage,threshold,low_support
+energy_isolation,5,4,labelmodel,0.1807,0.5,False
+bypassing_safety_controls,5,4,labelmodel,0.191,0.5,False
+working_at_height,5,3,labelmodel,0.3273,0.5,False
+line_of_fire,9,8,labelmodel,0.3016,0.5,False
+safe_mechanical_lifting,4,3,labelmodel,0.1603,0.55,False
+confined_space,5,2,rule_or_fallback,0.2938,0.6,True
+hot_work,4,3,labelmodel,0.2252,0.5,False
+driving,5,3,labelmodel,0.3549,0.5,False
+work_authorisation,1,1,rule_or_fallback,0.0001,0.5,True
